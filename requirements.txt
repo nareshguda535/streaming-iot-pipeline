@@ -1,0 +1,7 @@
+# Local micro-batch engine — enough to run the demo end-to-end:
+pandas>=2.0
+pyarrow>=14.0
+# Spark Structured Streaming engine (also requires a Java 11/17 runtime):
+pyspark>=3.5
+# Optional: publish to a real Kafka broker (producer.py --mode kafka):
+kafka-python>=2.0
